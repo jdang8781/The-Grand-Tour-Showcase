@@ -40,4 +40,4 @@ An Oregon Trail-inspired game where you take your band on a world tour and learn
 
 ## Credits
 
-Made by Jenny Dang. Landmark facts, quiz questions and the arrival artwork were generated with ChatGPT, and parts of the code were written with help from AI tools. Icons from [game-icons.net](https://game-icons.net).
+Made by Jenny Dang. Landmark facts, quiz questions and the arrival artwork were generated with ChatGPT. Icons from [game-icons.net](https://game-icons.net).
